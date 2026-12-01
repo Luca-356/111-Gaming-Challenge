@@ -2,7 +2,7 @@
 
 Eine kleine Website zum Abhaken von 111 harten Gaming-Challenges – von Malenia bis NES-Tetris.
 
-**Live:** https://luca-356.github.io/111-gaming-challenge/
+**Live:** https://luca-356.github.io/111-Gaming-Challenge/
 
 ## Funktionen
 
