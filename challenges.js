@@ -1,0 +1,197 @@
+/*
+ * Die Liste aller Challenges.
+ *
+ * Neue Challenge hinzufügen: einfach einen Eintrag in die passende Kategorie
+ * schreiben und eine neue, noch nicht vergebene id verwenden.
+ * Die ids bitte nie ändern oder neu vergeben – daran hängt der gespeicherte Fortschritt.
+ *
+ * difficulty: "Mittel" | "Schwer" | "Sehr schwer" | "Brutal"
+ */
+window.CHALLENGE_DATA = [
+  {
+    category: "Soulslike & Bosse",
+    icon: "⚔️",
+    items: [
+      { id: 1, title: "Elden Ring: Malenia ohne Geisterasche und ohne Koop besiegen", effort: "~100 h (inkl. Spiel)", difficulty: "Sehr schwer" },
+      { id: 2, title: "Elden Ring – Shadow of the Erdtree: Radahn (Gemahl der Verheißung) solo legen", effort: "+40–60 h (nach Hauptspiel)", difficulty: "Brutal" },
+      { id: 3, title: "Sekiro: Isshin, den Schwertheiligen, besiegen", effort: "40–50 h", difficulty: "Sehr schwer" },
+      { id: 4, title: "Nine Sols: Eigong besiegen (wahres Ende)", effort: "30–40 h", difficulty: "Sehr schwer" },
+      { id: 5, title: "Dark Souls: durchspielen, Ornstein & Smough ohne Beschwörung", effort: "40–50 h", difficulty: "Schwer" },
+      { id: 6, title: "Hollow Knight: Path of Pain schaffen", effort: "50–60 h (inkl. Spiel)", difficulty: "Sehr schwer" },
+      { id: 7, title: "Hollow Knight: Pantheon von Hallownest (P5) abschließen", effort: "80–120 h", difficulty: "Brutal" },
+      { id: 8, title: "Cuphead: komplett auf Expert durchspielen", effort: "20–30 h", difficulty: "Sehr schwer" },
+      { id: 9, title: "Lies of P durchspielen", effort: "35–45 h", difficulty: "Schwer" },
+      { id: 10, title: "Einen Soulslike-Boss komplett ohne Treffer (No-Hit) besiegen", effort: "5–20 h Übung", difficulty: "Sehr schwer" },
+    ],
+  },
+  {
+    category: "Retro-Klassiker",
+    icon: "🕹️",
+    items: [
+      { id: 11, title: "Super Mario 64: alle 120 Sterne", effort: "20–25 h", difficulty: "Mittel" },
+      { id: 12, title: "Zelda: Ocarina of Time durchspielen – Wassertempel ohne Guide", effort: "~30 h", difficulty: "Mittel" },
+      { id: 13, title: "Super Mario Bros. (NES) ohne Warp-Zonen durchspielen", effort: "10–20 h", difficulty: "Mittel" },
+      { id: 14, title: "Contra (NES) ohne Konami-Code durchspielen", effort: "10–30 h", difficulty: "Schwer" },
+      { id: 15, title: "Doom (1993) auf Ultra-Violence durchspielen", effort: "15–20 h", difficulty: "Schwer" },
+      { id: 16, title: "Half-Life 1 & 2 inkl. Episoden durchspielen", effort: "~40 h", difficulty: "Mittel" },
+      { id: 17, title: "Mega Man 2 ohne Continues durchspielen", effort: "10–15 h", difficulty: "Schwer" },
+      { id: 18, title: "Final Fantasy VII (Original) durchspielen", effort: "40–50 h", difficulty: "Mittel" },
+      { id: 19, title: "Chrono Trigger durchspielen", effort: "25–30 h", difficulty: "Mittel" },
+      { id: 20, title: "Battletoads (NES): den Turbo Tunnel schaffen", effort: "10–20 h", difficulty: "Sehr schwer" },
+    ],
+  },
+  {
+    category: "Singleplayer-Meilensteine",
+    icon: "🏆",
+    items: [
+      { id: 21, title: "The Witcher 3 auf Todesmarsch inkl. beider DLCs", effort: "~150 h", difficulty: "Schwer" },
+      { id: 22, title: "Dead Space Remake auf Impossible (ein Save, Tod = vorbei)", effort: "25–40 h", difficulty: "Sehr schwer" },
+      { id: 23, title: "Baldur's Gate 3 im Ehrenmodus gewinnen (ein Save, Tod = vorbei)", effort: "150–200 h", difficulty: "Sehr schwer" },
+      { id: 24, title: "The Last of Us Part II auf Grounded durchspielen", effort: "40–60 h", difficulty: "Schwer" },
+      { id: 25, title: "God of War (2018): Walkürenkönigin Sigrún auf höchster Stufe besiegen", effort: "50–60 h", difficulty: "Sehr schwer" },
+      { id: 26, title: "Mass Effect Trilogie: Selbstmordmission ohne einen einzigen Verlust", effort: "100–120 h", difficulty: "Mittel" },
+      { id: 27, title: "Outer Wilds komplett ohne Guide und Spoiler lösen", effort: "20–25 h", difficulty: "Mittel" },
+      { id: 28, title: "Breath of the Wild: alle 120 Schreine + Ganon", effort: "~100 h", difficulty: "Mittel" },
+      { id: 29, title: "Cyberpunk 2077 + Phantom Liberty: alle Enden sehen", effort: "~100 h", difficulty: "Mittel" },
+      { id: 30, title: "Metal Gear Solid 3 durchspielen, ohne einen Gegner zu töten", effort: "20–25 h", difficulty: "Schwer" },
+    ],
+  },
+  {
+    category: "Speedrun & Technik",
+    icon: "⏱️",
+    items: [
+      { id: 31, title: "Einen eigenen Run auf speedrun.com einreichen (verifiziert)", effort: "10–30 h", difficulty: "Mittel" },
+      { id: 32, title: "Super Mario 64: 16 Star unter 25 Minuten", effort: "30–60 h Übung", difficulty: "Schwer" },
+      { id: 33, title: "Portal: Glitchless unter 25 Minuten", effort: "15–30 h", difficulty: "Mittel" },
+      { id: 34, title: "Minecraft: Enderdrache auf Random Seed unter 30 Minuten", effort: "30–80 h", difficulty: "Schwer" },
+      { id: 35, title: "Celeste: Any% unter 45 Minuten", effort: "40–60 h", difficulty: "Schwer" },
+      { id: 36, title: "Resident Evil 2 Remake: S+-Rang holen", effort: "25–35 h", difficulty: "Schwer" },
+      { id: 37, title: "Super Mario Bros.: Any% unter 6 Minuten", effort: "30–60 h Übung", difficulty: "Sehr schwer" },
+      { id: 38, title: "Super Mario Odyssey: Any% unter 1:30 h", effort: "40–60 h", difficulty: "Schwer" },
+      { id: 39, title: "Hollow Knight: Any% unter 1:30 h", effort: "40–70 h", difficulty: "Schwer" },
+      { id: 40, title: "Einen Weltrekord halten – egal wie obskur Spiel oder Kategorie", effort: "20–100+ h", difficulty: "Brutal" },
+    ],
+  },
+  {
+    category: "Self-Challenges",
+    icon: "🎯",
+    items: [
+      { id: 41, title: "Sekiro mit Glocke des Dämons und ohne Kuros Glücksbringer durchspielen", effort: "40–60 h", difficulty: "Brutal" },
+      { id: 42, title: "Dark Souls auf Soul Level 1 durchspielen", effort: "40–60 h", difficulty: "Sehr schwer" },
+      { id: 43, title: "Elden Ring auf Rune Level 1 durchspielen", effort: "80–120 h", difficulty: "Brutal" },
+      { id: 44, title: "Skyrim auf Legendär ohne Schnellreise durchspielen", effort: "80–120 h", difficulty: "Mittel" },
+      { id: 45, title: "Minecraft Hardcore: Enderdrache besiegen, ohne zu sterben", effort: "20–40 h", difficulty: "Schwer" },
+      { id: 46, title: "Dishonored: nie entdeckt werden und niemanden töten", effort: "20–25 h", difficulty: "Schwer" },
+      { id: 47, title: "Undertale: Pazifist- und Genozid-Route (inkl. Sans)", effort: "20–25 h", difficulty: "Mittel" },
+      { id: 48, title: "Fallout: New Vegas im Hardcore-Modus auf Sehr schwer", effort: "60–80 h", difficulty: "Schwer" },
+      { id: 49, title: "Hitman: Silent Assassin, Suit Only auf einer kompletten Mission", effort: "5–10 h", difficulty: "Schwer" },
+      { id: 50, title: "Ein komplettes Spiel mit ausgeblendetem HUD durchspielen", effort: "20–40 h", difficulty: "Mittel" },
+    ],
+  },
+  {
+    category: "Strategie & Köpfchen",
+    icon: "🧠",
+    items: [
+      { id: 51, title: "Civilization VI auf Gottheit gewinnen", effort: "50–100 h", difficulty: "Sehr schwer" },
+      { id: 52, title: "XCOM 2 auf Legende + Ironman gewinnen", effort: "80–120 h", difficulty: "Brutal" },
+      { id: 53, title: "Slay the Spire: Ascension 20 gewinnen", effort: "150–300 h", difficulty: "Sehr schwer" },
+      { id: 54, title: "StarCraft II: Wings of Liberty auf Brutal", effort: "25–35 h", difficulty: "Sehr schwer" },
+      { id: 55, title: "Factorio: Rakete auf einer Death World starten", effort: "80–150 h", difficulty: "Sehr schwer" },
+      { id: 56, title: "Into the Breach auf Hard gewinnen", effort: "20–40 h", difficulty: "Schwer" },
+      { id: 57, title: "FTL auf Hard gewinnen", effort: "30–60 h", difficulty: "Schwer" },
+      { id: 58, title: "Frostpunk auf Extrem überleben", effort: "20–40 h", difficulty: "Schwer" },
+      { id: 59, title: "Darkest Dungeon im Stygian-/Bloodmoon-Modus durchspielen", effort: "80–100 h", difficulty: "Sehr schwer" },
+      { id: 60, title: "Age of Empires II: 1v1 gegen die Extreme-KI gewinnen", effort: "50–150 h", difficulty: "Schwer" },
+    ],
+  },
+  {
+    category: "Rennen & Sims",
+    icon: "🏎️",
+    items: [
+      { id: 61, title: "iRacing: ein offizielles Rennen gewinnen", effort: "40–80 h", difficulty: "Sehr schwer" },
+      { id: 62, title: "Trackmania: im Cup of the Day eine Division gewinnen", effort: "30–60 h", difficulty: "Sehr schwer" },
+      { id: 63, title: "Assetto Corsa: Nordschleife fehlerfrei unter 7:00 im GT3-Auto", effort: "20–40 h", difficulty: "Sehr schwer" },
+      { id: 64, title: "Assetto Corsa: Ebisu Minami komplett am Stück durchdriften (Mod-Strecke)", effort: "20–40 h", difficulty: "Schwer" },
+      { id: 65, title: "EA SPORTS WRC: eine komplette Rallye gegen die KI auf höchster Stufe gewinnen", effort: "20–40 h", difficulty: "Sehr schwer" },
+      { id: 66, title: "Trackmania: alle Autor-Medaillen einer offiziellen Saison-Kampagne", effort: "30–60 h", difficulty: "Sehr schwer" },
+      { id: 67, title: "Ein 24h-Rennen im Team in einer Sim fahren", effort: "20–40 h (inkl. Vorbereitung)", difficulty: "Schwer" },
+      { id: 68, title: "Dirt Rally 2.0: komplette Rallye ohne Neustart, Cockpit-Cam", effort: "15–30 h", difficulty: "Schwer" },
+      { id: 69, title: "EA SPORTS WRC: Rallye Monte-Carlo bei Nacht im Gruppe-B-Auto ohne Neustart", effort: "15–25 h", difficulty: "Sehr schwer" },
+      { id: 70, title: "Le Mans Ultimate: ein 6h-Rennen solo durchfahren – ohne Crash", effort: "15–25 h", difficulty: "Schwer" },
+    ],
+  },
+  {
+    category: "Shooter & Reflexe",
+    icon: "💥",
+    items: [
+      { id: 71, title: "Doom Eternal auf Ultra-Nightmare (Permadeath) durchspielen", effort: "60–100 h", difficulty: "Brutal" },
+      { id: 72, title: "Halo 2 auf Legendär durchspielen", effort: "15–25 h", difficulty: "Sehr schwer" },
+      { id: 73, title: "CoD 4: Mile High Club auf Veteran", effort: "2–10 h", difficulty: "Sehr schwer" },
+      { id: 74, title: "CoD: World at War auf Veteran durchspielen", effort: "20–30 h", difficulty: "Sehr schwer" },
+      { id: 75, title: "Titanfall 2 auf Master durchspielen", effort: "10–15 h", difficulty: "Mittel" },
+      { id: 76, title: "GoldenEye 007 auf 00 Agent durchspielen", effort: "20–30 h", difficulty: "Sehr schwer" },
+      { id: 77, title: "ULTRAKILL: einen P-Rang holen", effort: "10–20 h", difficulty: "Schwer" },
+      { id: 78, title: "Max Payne auf Dead on Arrival durchspielen", effort: "15–25 h", difficulty: "Sehr schwer" },
+      { id: 79, title: "Wolfenstein: The New Order auf Über durchspielen", effort: "20–25 h", difficulty: "Schwer" },
+      { id: 80, title: "Hotline Miami 1 & 2 komplett durchspielen", effort: "15–20 h", difficulty: "Schwer" },
+    ],
+  },
+  {
+    category: "Skill-Nischen",
+    icon: "🎮",
+    items: [
+      { id: 81, title: "Crypt of the NecroDancer: All-Zones-Modus mit Cadence gewinnen", effort: "40–60 h", difficulty: "Sehr schwer" },
+      { id: 82, title: "Beat Saber: Full Combo auf einem Expert+-Song", effort: "30–60 h", difficulty: "Sehr schwer" },
+      { id: 83, title: "NES-Tetris: auf Level 18 starten und Level 29 erreichen", effort: "50–150 h", difficulty: "Brutal" },
+      { id: 84, title: "Geometry Dash: einen Demon-Level schaffen", effort: "20–60 h", difficulty: "Sehr schwer" },
+      { id: 85, title: "Getting Over It durchspielen", effort: "5–20 h", difficulty: "Schwer" },
+      { id: 86, title: "Jump King durchspielen", effort: "15–30 h", difficulty: "Sehr schwer" },
+      { id: 87, title: "Rocket League: einen Flip Reset im echten Match verwandeln", effort: "20–50 h Training", difficulty: "Sehr schwer" },
+      { id: 88, title: "Rocket League: ein Ceiling-Shot-Tor im echten Match", effort: "10–20 h Training", difficulty: "Schwer" },
+      { id: 89, title: "The Witness: alle Rätsel inkl. Challenge lösen", effort: "40–60 h", difficulty: "Schwer" },
+      { id: 90, title: "Super Hexagon: alle 6 Level schaffen", effort: "10–30 h", difficulty: "Sehr schwer" },
+    ],
+  },
+  {
+    category: "Roguelikes & Indies",
+    icon: "🎲",
+    items: [
+      { id: 91, title: "Hades: einen Run mit 32 Hitze gewinnen", effort: "150–250 h", difficulty: "Brutal" },
+      { id: 92, title: "Hades II: das wahre Ende erreichen", effort: "60–80 h", difficulty: "Mittel" },
+      { id: 93, title: "Returnal durchspielen inkl. wahrem Ende", effort: "40–60 h", difficulty: "Schwer" },
+      { id: 94, title: "Dead Cells: auf 5 Boss Cells gewinnen", effort: "100–200 h", difficulty: "Brutal" },
+      { id: 95, title: "Spelunky 2: den Kosmischen Ozean (7-99) erreichen", effort: "~200+ h", difficulty: "Brutal" },
+      { id: 96, title: "Celeste: Kapitel 9 (Farewell) + alle B-Sides", effort: "50–80 h", difficulty: "Sehr schwer" },
+      { id: 97, title: "Super Meat Boy: alle Dark-World-Level", effort: "30–50 h", difficulty: "Sehr schwer" },
+      { id: 98, title: "Risk of Rain 2: auf Monsoon gewinnen", effort: "30–60 h", difficulty: "Schwer" },
+      { id: 99, title: "Enter the Gungeon: den Lich besiegen", effort: "50–80 h", difficulty: "Schwer" },
+      { id: 100, title: "Balatro: auf Gold Stake gewinnen", effort: "40–80 h", difficulty: "Schwer" },
+    ],
+  },
+  {
+    category: "Character Action",
+    icon: "🗡️",
+    items: [
+      { id: 101, title: "Devil May Cry 5 auf Dante Must Die durchspielen", effort: "40–60 h", difficulty: "Sehr schwer" },
+      { id: 102, title: "Ninja Gaiden Sigma (Master Collection) auf Master Ninja durchspielen", effort: "40–60 h", difficulty: "Brutal" },
+      { id: 103, title: "Bayonetta auf Non-Stop Infinite Climax durchspielen", effort: "40–60 h", difficulty: "Sehr schwer" },
+      { id: 104, title: "Metal Gear Rising auf Revengeance durchspielen", effort: "20–30 h", difficulty: "Sehr schwer" },
+      { id: 105, title: "Sifu auf Meister durchspielen", effort: "25–40 h", difficulty: "Sehr schwer" },
+      { id: 106, title: "Devil May Cry 3 auf Dante Must Die durchspielen", effort: "30–50 h", difficulty: "Brutal" },
+    ],
+  },
+  {
+    category: "Horror & Survival",
+    icon: "👻",
+    items: [
+      { id: 107, title: "Resident Evil 4 Remake auf Profi durchspielen", effort: "30–40 h", difficulty: "Sehr schwer" },
+      { id: 108, title: "Alien: Isolation auf Albtraum durchspielen", effort: "25–35 h", difficulty: "Schwer" },
+      { id: 109, title: "Outlast auf Insane durchspielen (ein Leben)", effort: "10–20 h", difficulty: "Sehr schwer" },
+      { id: 110, title: "Silent Hill 2 Remake auf Schwer (Kampf + Rätsel)", effort: "15–25 h", difficulty: "Schwer" },
+      { id: 111, title: "The Long Dark: 100 Tage auf Interloper überleben", effort: "50–100 h", difficulty: "Sehr schwer" },
+    ],
+  },
+];
+
+/* Challenges, die beim allerersten Öffnen schon abgehakt sind (Stand der Tabelle). */
+window.CHALLENGE_INITIAL_DONE = [16];
