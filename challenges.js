@@ -51,7 +51,7 @@ window.CHALLENGE_DATA = [
       { id: 25, title: "God of War (2018): Walkürenkönigin Sigrún auf höchster Stufe besiegen", effort: "50–60 h", difficulty: "Sehr schwer" },
       { id: 26, title: "Mass Effect Trilogie: Selbstmordmission ohne einen einzigen Verlust", effort: "100–120 h", difficulty: "Mittel" },
       { id: 27, title: "Outer Wilds komplett ohne Guide und Spoiler lösen", effort: "20–25 h", difficulty: "Mittel" },
-      { id: 112, title: "Red Dead Redemption 2: 100 % Spielabschluss", effort: "~150 h", difficulty: "Mittel" },
+      { id: 113, title: "Ghost of Tsushima auf Tödlich durchspielen", effort: "40–60 h", difficulty: "Schwer" },
       { id: 29, title: "Cyberpunk 2077 + Phantom Liberty: alle Enden sehen", effort: "~100 h", difficulty: "Mittel" },
       { id: 30, title: "Metal Gear Solid 3 durchspielen, ohne einen Gegner zu töten", effort: "20–25 h", difficulty: "Schwer" },
     ],
